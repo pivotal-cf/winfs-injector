@@ -1,6 +1,6 @@
 module github.com/pivotal-cf/winfs-injector
 
-go 1.27.4
+go 1.27.5
 
 require (
 	code.cloudfoundry.org/archiver v0.96.0
