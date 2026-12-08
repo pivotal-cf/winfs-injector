@@ -5,11 +5,11 @@
 class WinfsInjector < Formula
   desc ""
   homepage ""
-  version "0.38.0"
+  version "0.39.0"
 
   on_macos do
-    url "https://github.com/pivotal-cf/winfs-injector/releases/download/0.38.0/winfs-injector-darwin.tar.gz"
-    sha256 "0712c4cdc16a496e89d2f694d6b0cfb519b72ab09e5dde1bcd595ac97572194b"
+    url "https://github.com/pivotal-cf/winfs-injector/releases/download/0.39.0/winfs-injector-darwin.tar.gz"
+    sha256 "290f244d28fed1e2dd552c6a5e93545619d784bf793e24899472675ed782f0a4"
 
     define_method(:install) do
       bin.install "winfs-injector"
@@ -28,8 +28,8 @@ class WinfsInjector < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pivotal-cf/winfs-injector/releases/download/0.38.0/winfs-injector-linux.tar.gz"
-      sha256 "7b024d0e4425916e26d82099a5745d29449344407cd2988c12a794ffc6ec0509"
+      url "https://github.com/pivotal-cf/winfs-injector/releases/download/0.39.0/winfs-injector-linux.tar.gz"
+      sha256 "8e4ee3ea208a46edb6cc6907aac8c6751e1920dc65d73912eac79ce42b7623a4"
       define_method(:install) do
         bin.install "winfs-injector"
       end
